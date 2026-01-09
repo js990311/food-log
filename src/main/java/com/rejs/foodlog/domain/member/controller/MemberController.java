@@ -18,6 +18,11 @@ import java.security.SignatureException;
 public class MemberController {
     private final MemberService memberService;
 
+    @GetMapping("/login")
+    public String getLogin(){
+        return "login";
+    }
+
     @GetMapping("/signup")
     public String getSignUp(){
         return "signup";
