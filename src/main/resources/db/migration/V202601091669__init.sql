@@ -8,7 +8,7 @@ CREATE TABLE `stored_images` (
 
 );
 
-CREATE TABLE `Member` (
+CREATE TABLE `members` (
     `member_id`	BIGINT	NOT NULL AUTO_INCREMENT,
     `email`	VARCHAR(255)	NULL,
     `password`	VARCHAR(255)	NULL,
@@ -58,7 +58,7 @@ REFERENCES `food_logs` (
 ALTER TABLE `food_logs` ADD CONSTRAINT `FK_Member_TO_food_logs_1` FOREIGN KEY (
                                                                            `member_id`
 )
-REFERENCES `Member` (
+REFERENCES `members` (
                      `member_id`
     );
 
