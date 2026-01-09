@@ -1,7 +1,7 @@
 server:
   jsp-servlet:
     init-parameters:
-      development: false
+      development: true
 
 spring:
   application:
@@ -27,3 +27,9 @@ spring:
         order_inserts: true
   flyway:
     enabled: true
+
+logging:
+  level:
+    org.springframework.security: DEBUG
+    org.springframework.security.web: DEBUG
+    org.springframework.web: DEBUG
