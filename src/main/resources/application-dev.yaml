@@ -1,0 +1,29 @@
+server:
+  jsp-servlet:
+    init-parameters:
+      development: false
+
+spring:
+  application:
+    name: foodlog
+  web:
+    resources:
+      static-locations: classpath:/static/,classpath:/public/,classpath:/resources/
+  mvc:
+    view:
+      prefix: /WEB-INF/views/
+      suffix: .jsp
+  datasource:
+    url: jdbc:mariadb://${DATASOURCE_HOST}/${DATASOURCE_DB_NAME}
+    username: ${DATASOURCE_USERNAME}
+    password: ${DATASOURCE_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        jdbc.batch_size: 50
+        order_inserts: true
+  flyway:
+    enabled: true

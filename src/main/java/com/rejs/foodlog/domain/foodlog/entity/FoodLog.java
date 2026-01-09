@@ -22,7 +22,7 @@ import java.time.LocalDateTime;
 @Table(name = "food_logs")
 public class FoodLog extends BaseEntity {
     @Id
-    @Column
+    @Column(name = "food_log_id")
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
